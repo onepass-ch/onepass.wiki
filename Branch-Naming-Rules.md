@@ -1,5 +1,3 @@
-# Branch & Commit Message Rules
-
 > This page describes the repository's branch naming and commit message conventions. These rules are considered stable and do not change frequently.
 
 ---
