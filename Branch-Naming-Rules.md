@@ -35,3 +35,40 @@ $(issue-number)-$(issue-title)
 
 If you want to classify branches by type, add a prefix before the title, still starting with the issue number:
 
+```
+$(issue-number)-feature-$(issue-title)
+$(issue-number)-bugfix-$(issue-title)
+$(issue-number)-chore-$(issue-title)
+```
+
+Example: `512-feature-export-csv`
+
+**Regex suggestions**
+
+- Basic format:
+```
+^[0-9]+-[a-z0-9]+(?:-[a-z0-9]+)*$
+```
+
+- With optional type prefix:
+```
+^[0-9]+-(feature|bugfix|chore|docs|test)-[a-z0-9]+(?:-[a-z0-9]+)*$
+```
+
+**Common Git commands**
+
+```bash
+# Create a new branch from main
+git checkout -b 245-add-bulk-import-api origin/main
+
+# Push and set upstream
+git push -u origin 245-add-bulk-import-api
+```
+
+### Why this matters
+
+- You immediately know what the branch is about and which Issue it belongs to.
+
+- Easy to find with shell autocompletion (git checkout 245-<Tab>).
+
+- Strong traceability to issues and tickets.
