@@ -1,3 +1,6 @@
+> This page describes the repository's commit message conventions. 
+
+---
 Every commit message should follow this structure:
 
 ```
