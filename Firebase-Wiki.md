@@ -1,0 +1,1 @@
+In our project, we use `gradle/libs.versions.toml` for the plugin version control.
