@@ -60,7 +60,7 @@ Add login, map, and offline validation features
 # Description:
 Big update with multiple new features.
 ```
-###Example 3 — Poor Commit Hygiene
+### Example 3 — Poor Commit Hygiene
 ```markdown
 # Title:
 Some changes lol (might need to rewrite everything in rust https://doc.rust-lang.org/stable/book/index.html)
