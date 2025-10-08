@@ -83,7 +83,7 @@ Closes #101
 ## 🔍 Review Workflow
 All Pull Requests (PRs) must be reviewed before merging to maintain quality, consistency, and stability across the project.
 
-- **Assign at least one reviewer** for every PR.  
+- **Assign at least two reviewers** for every PR.  
 - The **reviewer** is responsible for verifying:
   - **Correctness** of logic and functionality.  
   - **Readability** and **maintainability** of the code.  
