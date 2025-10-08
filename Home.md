@@ -7,5 +7,6 @@ This wiki contains all internal documentation, technical references, and process
 - [Pr review process]() - How to do and review a PR
 - [Communication Protocol]() - Guidelines for handling complex merges or potential conflicts.
 - [Branch naming rules](https://github.com/onepass-ch/onepass/wiki/Branch-Naming-Rules) - Standardized naming for feature, bugfix etc ...
+- [Commit naming rules](https://github.com/onepass-ch/onepass/wiki/Commit-message-rules) - Standardized naming for commit messages.
 ## 2. Usefull links
 - [Figma](https://www.figma.com/design/fwkbBN31kliusHJiytydyB/OnePass?node-id=0-1&p=f&t=hV6KLdf2xlYTPuUI-0)
