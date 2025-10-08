@@ -11,25 +11,34 @@ All code changes must go through a **Pull Request (PR)**. This ensures that ever
 ## 🧠 Example PR
 ```markdown
 # Title:
-Add offline caching for animal sightings
+Add offline validation and ticket caching for events
 
 # Description:
 ## Purpose of the change
-This PR implements offline caching for animal sightings, allowing users to view their previously recorded sightings even without an internet connection. Data is cached locally on the device and synced automatically when the app reconnects.
+This PR introduces offline caching and validation for event tickets in the OnePass app.  
+Organizers can now scan and validate tickets even without an active internet connection.  
+Validated tickets are stored locally and automatically synced with Firebase once the device reconnects.  
+This feature improves reliability for venues with unstable connectivity.
 
 ## Related issues
-Closes #57
+Closes #42
 
 ## Trade-offs or known limitations
-- Currently, only the last 50 sightings are cached to avoid storage overflow.
-- Images are compressed for storage, which slightly reduces quality.
-- Offline rescue alerts are not available; notifications require internet.
+- Only the last 100 scanned tickets are cached locally to limit storage usage.  
+- Offline validations are device-specific and not shared across multiple validator devices.  
+- In rare cases of concurrent validation during offline mode, duplicate scans are reconciled on sync.  
+- Event and ticket metadata updates (e.g., event cancellation) require internet access.  
 
 ## How to test
-1. Open the app with internet connected and add a few new sightings.
-2. Turn off Wi-Fi and mobile data.
-3. Verify that previously added sightings are visible in the collection and map.
-4. Reconnect to the internet and confirm that new sightings sync to Firebase automatically.
+1. Open the OnePass app and sign in as an event organizer.  
+2. Connect to the internet and open the **Validation** screen for a published event.  
+3. Scan several valid tickets to confirm online validation works.  
+4. Disable Wi-Fi and mobile data.  
+5. Continue scanning tickets — each should show a temporary “Validated (Offline)” status.  
+6. Reconnect the device to the internet and wait for sync to complete.  
+7. Verify in Firebase that all scanned tickets have their `state` updated to `redeemed`.  
+8. Open the event dashboard to confirm synced validation statistics match the number of offline scans.
+
 
 ```
 
