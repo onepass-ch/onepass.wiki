@@ -1,5 +1,5 @@
 All code changes must go through a **Pull Request (PR)**. This ensures that every change is **reviewed**, **tested**, and **clearly documented** before merging.
-## 🧩 Pull Request (PR) Guidelines
+## Pull Request (PR) Guidelines
 - Keep PRs **small** and focused on a single feature or bugfix.  
 - Include a **descriptive title** and a **detailed description** with the following sections:  
   - **Purpose of the change**  
@@ -8,7 +8,7 @@ All code changes must go through a **Pull Request (PR)**. This ensures that ever
   - **How to test**  
 - Include **unit/integration tests** where applicable.  
 - Use **Draft PRs** to request early feedback on work-in-progress code.
-## 🧠 Example PR
+## Example PR
 ```markdown
 # Title:
 Add offline validation and ticket caching for events
@@ -65,7 +65,7 @@ Big update with multiple new features.
 # Title:
 Some changes lol (might need to rewrite everything in rust https://doc.rust-lang.org/stable/book/index.html)
 ```
-## 🧾 Small PRs
+##  Small PRs
 All **small or minor changes** (e.g., typos, minor refactors, or single-line bug fixes) should still go through a **Pull Request (PR)** to maintain consistency and traceability.  
 These PRs require less documentation but must follow the same review and CI process before merging.
 
